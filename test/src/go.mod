@@ -1,8 +1,6 @@
 module github.com/cloudposse/terraform-aws-codeartifact
 
-go 1.24
-
-toolchain go1.24.0
+go 1.25
 
 require (
 	// Known security flaws in terratest dependencies prior to v0.40.15
@@ -52,7 +50,7 @@ require (
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
-	github.com/klauspost/compress v1.15.9 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/mailru/easyjson v0.7.7 // indirect
 	github.com/mattn/go-zglob v0.0.3 // indirect
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
